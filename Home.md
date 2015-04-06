@@ -7,7 +7,7 @@ To be submitted as a theme for a team project at the 2015 International Space Ap
 
 ISAC Challenge Category: **Earth**
 
-Overlap with Earth Challenge themes (日本語翻訳のHackpadリンク)::
+Overlap with Earth Challenge themes ([日本語翻訳](https://hackpad.com/SpaceApps-2015-Challenge--kJXdN2xs3sG)):
  
 **[Forest Monitor Mapping](https://2015.spaceappschallenge.org/challenge/forest-monitor-mapping/)**
 
