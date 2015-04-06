@@ -9,11 +9,11 @@ ISAC Challenge Category: **Earth**
 
 Overlap with Earth Challenge themes (日本語翻訳のHackpadリンク)::
  
-**Forest Monitor Mapping**
+**[Forest Monitor Mapping](https://2015.spaceappschallenge.org/challenge/forest-monitor-mapping/)**
 
-**Clean Water Mapping**
+**[Clean Water Mapping](https://2015.spaceappschallenge.org/challenge/clean-water-mapping/)**
 
-**Crop Alert – Learning From the Growers**
+**[Crop Alert – Learning From the Growers](https://2015.spaceappschallenge.org/challenge/crop-alert-learning-growers/)**
 
  
 **Abstract**
