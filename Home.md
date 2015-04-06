@@ -6,7 +6,7 @@
 
 [Submitted](https://2015.spaceappschallenge.org/project/eleo-remote-sensing---forecasting-floods-landslides-and-insect-pest-outbreaks/) as a theme for a team project at the [2015 International Space Apps Challenge (ISAC) in Tokyo](https://2015.spaceappschallenge.org/location/tokyo/).
 
-ISAC Challenge Category: **Earth**
+ISAC Challenge Category: **[Earth](https://2015.spaceappschallenge.org/challenge/category/earth/)**
 
 Overlap with Earth Challenge themes ([日本語翻訳](https://hackpad.com/SpaceApps-2015-Challenge--kJXdN2xs3sG)):
  
