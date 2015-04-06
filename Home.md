@@ -10,11 +10,11 @@ ISAC Challenge Category: **[Earth](https://2015.spaceappschallenge.org/challenge
 
 Overlap with Earth Challenge themes ([日本語翻訳](https://hackpad.com/SpaceApps-2015-Challenge--kJXdN2xs3sG)):
  
-**[Forest Monitor Mapping](https://2015.spaceappschallenge.org/challenge/forest-monitor-mapping/)**
++ **[Forest Monitor Mapping](https://2015.spaceappschallenge.org/challenge/forest-monitor-mapping/)**
 
-**[Clean Water Mapping](https://2015.spaceappschallenge.org/challenge/clean-water-mapping/)**
++ **[Clean Water Mapping](https://2015.spaceappschallenge.org/challenge/clean-water-mapping/)**
 
-**[Crop Alert – Learning From the Growers](https://2015.spaceappschallenge.org/challenge/crop-alert-learning-growers/)**
++ **[Crop Alert – Learning From the Growers](https://2015.spaceappschallenge.org/challenge/crop-alert-learning-growers/)**
 
  
 **Abstract**
