@@ -2,8 +2,9 @@
 **ELEO remote sensing - forecasting floods, landslides and insect pest outbreaks, with a focus on East Africa**
 
 [Draft - April 1st, 2015]
+[Draft 2 - April 6th, 2015]
 
-To be submitted as a theme for a team project at the 2015 International Space Apps Challenge (ISAC) in Tokyo
+[Submitted](https://2015.spaceappschallenge.org/project/eleo-remote-sensing---forecasting-floods-landslides-and-insect-pest-outbreaks/) as a theme for a team project at the [2015 International Space Apps Challenge (ISAC) in Tokyo](https://2015.spaceappschallenge.org/location/tokyo/).
 
 ISAC Challenge Category: **Earth**
 
