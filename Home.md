@@ -67,13 +67,17 @@ Among some possible projects (the team will need to choose):
 
 **Resources**
 
+**Literature**
+
+[[Annotated References]]
+
 **Expertise**
 
 + Rick Fleeter (Brown University/Sapienza University) and Mazlan Othman (formerly Mahathir's space advisor, then UNOOSA) are both veterans of several proposals for equatorial remote sensing satellites.
 
 + Duccio Rocchini, lead on some open source terrain reconstruction projects - http://gis.cri.fmach.it/rocchini/
 
-+ Icipe, a Kenyan entomology research organization - http://www.icipe.org/ - East Africa is very prone to floods, mudslides, and insect-borne/water-borne diseases (chiefly malaria).
++ _Icipe_, a Kenyan entomology research organization concerned chiefly with food security - http://www.icipe.org/ - East Africa is very prone to floods, mudslides, and insect-borne/water-borne diseases (chiefly malaria).
 
 
 **Software**
