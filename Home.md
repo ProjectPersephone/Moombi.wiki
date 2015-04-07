@@ -1,8 +1,9 @@
 
-**ELEO remote sensing - forecasting floods, landslides and insect pest outbreaks, with a focus on East Africa**
+## ELEO remote sensing - forecasting floods, landslides and insect pest outbreaks, with a focus on East Africa
 
 [Draft - April 1st, 2015]
 [Draft 2 - April 6th, 2015]
+[Draft 2 - April 7, 2015]
 
 [Submitted](https://2015.spaceappschallenge.org/project/eleo-remote-sensing---forecasting-floods-landslides-and-insect-pest-outbreaks/) as a theme for a team project at the [2015 International Space Apps Challenge (ISAC) in Tokyo](https://2015.spaceappschallenge.org/location/tokyo/).
 
@@ -17,15 +18,15 @@ Overlap with Earth Challenge themes ([日本語翻訳](https://hackpad.com/Space
 + **[Crop Alert – Learning From the Growers](https://2015.spaceappschallenge.org/challenge/crop-alert-learning-growers/)**
 
  
-**Abstract**
+### Abstract
 
-The premise of this project is that the potential of _equatorial_ low-Earth-orbit (ELEO) remote sensing satellites is still unrealized. The use of remote sensing satellites to help forecast and monitor disasters like floods and landslides is literally of vital importance, and especially so in tropical mountain regions. As part of improving people's lives in densely populated areas in the impoverished tropics, we should consider forecasting, monitoring and supporting disaster relief efforts related not just to floods and landslides, but also as much as possible to insect activity. There is a relationship between insect pest outbreaks and the watershed disasters of floods and mudslides. A large base of satellite imagery from equatorial land areas already exists to support research on the linkages. The Apps Challenge is an opportunity to experiment with the relevant image processing, particularly with simulated oversampling from multiple overflights, and with factoring out the effects of changes in landscape shadowing within a single daylight period. (The issues explored need not be limited to those of optical remote sensing, however). Among some possible components that could be coded and demonstrated in the Apps Challenge weekend, there are those related to image-database interfaces, to graphical display of the collected information, to image processing, to mobile apps for environmental data collection (from pest activity to landslide-risk zonation), and to mobile apps both for Earth-to-orbit messaging about the environmental conditions under study and (if properly equipped) for updating relief efforts via ELEO satellites when all other channels fail.
+> The premise of this project is that the potential of _equatorial_ low-Earth-orbit (ELEO) remote sensing satellites is still unrealized. The use of remote sensing satellites to help forecast and monitor disasters like floods and landslides is literally of vital importance, and especially so in tropical mountain regions. As part of improving people's lives in densely populated areas in the impoverished tropics, we should consider forecasting, monitoring and supporting disaster relief efforts related not just to floods and landslides, but also as much as possible to insect activity. There is a relationship between insect pest outbreaks and the watershed disasters of floods and mudslides. A large base of satellite imagery from equatorial land areas already exists to support research on the linkages. The Apps Challenge is an opportunity to experiment with the relevant image processing, particularly with simulated oversampling from multiple overflights, and with factoring out the effects of changes in landscape shadowing within a single daylight period. (The issues explored need not be limited to those of optical remote sensing, however). Among some possible components that could be coded and demonstrated in the Apps Challenge weekend, there are those related to image-database interfaces, to graphical display of the collected information, to image processing, to mobile apps for environmental data collection (from pest activity to landslide-risk zonation), and to mobile apps both for Earth-to-orbit messaging about the environmental conditions under study and (if properly equipped) for updating relief efforts via ELEO satellites when all other channels fail.
 
-**Premise**
+### Premise
 
 The premise of this project is that the potential of _equatorial_ low-Earth-orbit (ELEO) remote sensing satellites is still unrealized. Remote sensing satellites that revisit the same points very frequently (every 90 minutes or so) can be smaller. This is because oversampling can mostly compensate for the narrower sensor apertures of smaller satellites. If changes in shadowing (i.e., from the sun’s angle over terrain, and from transitory clouds) can be normalized away, this oversampling should be effective for all but the most rapid environmental changes. Lessons can be learned by correlating the data acquired from frequent overflights by ELEO remote sensing satellites with data from similarly-intensive ground observations, as well as from aerial remote sensing. These lessons might be applied to remote sensing satellites in orbits that cover more latitudes than just the equator, perhaps yielding value equal to the ELEO satellites even with lower visitation rates, and with less intensive supporting observations, both from the ground and from the air.
 
-**Disasters, Fast and Slow**
+### Disasters, Fast and Slow
 
 The use of remote sensing satellites to help forecast and monitor disasters like floods and landslides is literally of vital importance, and especially so in tropical mountain regions. The life-saving potential need not end with basic remote sensing. In the wake of these disasters, such satellites might also serve some emergency communications purposes. For example, if a mobile phone can be positioned at the focal point of an improvised parabolic dish pointed continuously at the satellite as it flies over, the satellite might act as a message buffer when local (terrestrial) links have failed because of damage from storms, floods or landslides. However, such disasters, while tragic, are not very frequent. You'd prefer ELEO remote-sensing satellites to be useful in other ways during normal times. Such satellites will fly just as frequently over an equatorial "ribbon" of tropical ocean, so surely there could also be oceanographic uses for all of the sensors and communications aboard. But the focus here is on the value of an Earth-to-orbit connection for communities at risk in the major land masses.
 
@@ -33,7 +34,7 @@ As part of improving people's lives in densely populated areas in the impoverish
 
 There is a relationship here between insect pest outbreaks and the watershed disasters of floods and mudslides. Insect pests can cause "slow-motion disasters" -- crop failures, disease outbreaks, in the same watersheds from which the floods and mudslides come. Droughts that dry up the soil around plant roots and kill soil-anchoring plants can loosen the soil on slopes. This increases landslide risk during a torrential rain, and can mean that downpours carry more mud into flooded areas. But insects can speed this process, by increasing the plant death rate. Droughts can also weaken crop plants and make them more vulnerable to insect pests, contributing to malnutrition, famine and refugee flows. Disastrous flooding in one area can carry dangerous insects (malarial mosquitoes, tsetse flies) to other areas. Climate change makes all of these problems worse. Greater variations in precipitation, to which East African peoples are especially exposed -- combined with high population growth (also a feature of East Africa) can make all of these disasters more lethal.
 
-**Starting Points**
+### Starting Points
 
 The Apps Challenge is an opportunity to experiment with the relevant image processing, particularly with simulated oversampling from multiple overflights, and with factoring out the effects of changes in landscape shadowing within a single daylight period.
 A large base of satellite imagery from equatorial land areas already exists. A great deal of it must overlap geographically, but with different sun angles and different cloud cover. These images can be collected from public sources. There is also a growing base of open source software for GIS and analyzing remote-sensing imagery. There is an established literature on remote sensing as it relates to estimating populations of insect pests.
@@ -50,7 +51,7 @@ The issues explored need not be limited to those of optical remote sensing. Ther
 
 The groundwork to be laid in the time between now and the Apps Challenge weekend should consist of identifying public domain data sets, open source software suites, and relevant experts to consult, and arriving at the definition of a project whose difficulty seems just right for completing something useful in a weekend. The desired result might relatively modest.
 
-**Possible Projects**
+### Possible Projects
 
 Among some possible projects (the team will need to choose):
 
@@ -65,25 +66,24 @@ Among some possible projects (the team will need to choose):
 (5) An East-Africa-friendly mobile app to be used with an improvised parabolic dish for tracking an ELEO satellite and beaming messages to it -- during normal times, sending collected data about watershed terrain and insect pests, and, in the wake of disasters, messages of potential life-saving value for refugees.
 
 
-**Resources**
+### Resources
 
-**Literature**
+#### Literature
 
 [[Annotated References]]
 
-**Expertise**
+#### Expertise
 
 + Rick Fleeter (Brown University/Sapienza University) and Mazlan Othman (formerly Mahathir's space advisor, then UNOOSA) are both veterans of several proposals for equatorial remote sensing satellites.
 
-+ Duccio Rocchini, lead on some open source terrain reconstruction projects - http://gis.cri.fmach.it/rocchini/
++ [Duccio Rocchini](http://gis.cri.fmach.it/rocchini/), lead on some open source terrain reconstruction projects - http://gis.cri.fmach.it/rocchini/
 
-+ _Icipe_, a Kenyan entomology research organization concerned chiefly with food security - http://www.icipe.org/ - East Africa is very prone to floods, mudslides, and insect-borne/water-borne diseases (chiefly malaria).
++ [icipe](http://www.icipe.org/), a Kenyan entomology research organization concerned chiefly with food security - http://www.icipe.org/ - East Africa is very prone to floods, mudslides, and insect-borne/water-borne diseases (chiefly malaria).
 
+###Software
 
-**Software**
+#### Orekit.org
 
-**Orekit.org:**
+  + [Orekit](https://www.orekit.org/) for orbital dynamics -- used by ESA, and the 2014 Tokyo Apps Challenge project, Sprite Orbits)
 
-  + **Orekit** (for orbital dynamics -- used by ESA, and the 2014 Tokyo Apps Challenge project, Sprite Orbits)
-
-  + **Rugged** (Orekit's new terrain toolkit)
+  + [Rugged](https://www.orekit.org/rugged/) - Orekit's new terrain toolkit
