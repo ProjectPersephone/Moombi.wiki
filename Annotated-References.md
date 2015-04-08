@@ -13,6 +13,6 @@ frequency temporal acquisitions.**"
 ### Leaf Image Sampling and Processing
 
  
-[Visual, semi-quantitative assessments allow accurate estimatesof leafminer population densities: an example comparing imageprocessing and visual evaluation of damage by the horsechestnut leafminer  Cameraria ohridella (Lep., Gracillariidae)](https://www.academia.edu/9178343/Visual_semi-quantitative_assessments_allow_accurate_estimates_of_leafminer_population_densities_an_example_comparing_image_processing_and_visual_evaluation_of_damage_by_the_horse_chestnut_leafminer_Cameraria_ohridella_Lep._Gracillariidae), M. Gilbert and J.-C. Gregoire, _Journal of Applied Entomology_, 2003
+[Visual, semi-quantitative assessments allow accurate estimates of leafminer population densities: an example comparing image processing and visual evaluation of damage by the horsechestnut leafminer _Cameraria ohridella_ (Lep., Gracillariidae)](https://www.academia.edu/9178343/Visual_semi-quantitative_assessments_allow_accurate_estimates_of_leafminer_population_densities_an_example_comparing_image_processing_and_visual_evaluation_of_damage_by_the_horse_chestnut_leafminer_Cameraria_ohridella_Lep._Gracillariidae), M. Gilbert and J.-C. Gregoire, _Journal of Applied Entomology_, 2003
 
-
+"... \[image processing\] tends to overestimate the damaged surface ... \[and\] is time consuming. It was estimated in this study, that each leaf required 4–5 min to be processed (picture taking, transfer and process) ... image processing presents no added value compared with visual assessments for estimating population density at the leaf level. The same results are obtained at the site level (i.e. when estimating several leaves collectively), although here image processing provides slightly better results." 
