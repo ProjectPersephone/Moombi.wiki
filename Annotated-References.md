@@ -21,9 +21,9 @@ frequency temporal acquisitions.**"
 
 [Automatic Detection of Landslides from SAR Images: Application to the 2011 Kii Landslides](http://www.eqh.dpri.kyoto-u.ac.jp/~masumi/etc/yamada2013apsar.pdf), Masumi Yamada, Manabu Hashimoto, Yo Fukushima, Yuki Matsushi, Masahiro Chigira
 
-"The [Kii Peninsula] landslides caused 56 fatalities and further 32 deaths due to flooding or other hazards in the Kii peninsula [3,4] [...] This is the second largest natural disaster in 2011 after the Tohoku-Oki earthquake and tsunami. [....] We constructed an automatic method to extract landslides from large images for quick detection after disasters [6,7]."
+"The *[Kii Peninsula] landslides caused 56 fatalities and further 32 deaths due to flooding or other hazards* in the Kii peninsula [3,4] [...] This is the second largest natural disaster in 2011 after the Tohoku-Oki earthquake and tsunami. [....] We constructed *an automatic method to extract landslides from large images for quick detection after disasters* [6,7]."
 
 "With a parameter set focusing on the completeness of detection, we achieved 98 % of detection from landslide catalog, but we have 50 times more false detection. With another parameter set focusing on the accuracy of
-detection, we achieved 80 % of detection from the catalog, and the signal-to-noise ratio was 27 %."
+detection, we achieved *80 % of detection from the catalog, and the signal-to-noise ratio was 27 %.*"
 
 
