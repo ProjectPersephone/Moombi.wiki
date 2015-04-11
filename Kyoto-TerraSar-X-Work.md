@@ -8,7 +8,7 @@ Extracted procedural details from [Automatic Detection of Landslides from SAR Im
 
 A. Suppress noise, mask [foreshortening zones](http://hosting.soonet.ca/eliris/remotesensing/bl130lec13.html)
 
-1. *Noise*: "[bilateral filter](https://en.wikipedia.org/wiki/Bilateral_filter) [8](http://conferences.wcfia.harvard.edu/sites/projects.iq.harvard.edu/files/imagenesmedicas/files/tomasi1998kg.pdf)"
+1. *Noise*: "[bilateral filter](https://en.wikipedia.org/wiki/Bilateral_filter) \[[8](http://conferences.wcfia.harvard.edu/sites/projects.iq.harvard.edu/files/imagenesmedicas/files/tomasi1998kg.pdf)\]"
 2. *Foreshortening*: "Pixels with intensity of outside of the measurement range ... were masked"
 
 B. Identify signals
