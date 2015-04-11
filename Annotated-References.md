@@ -23,7 +23,7 @@ frequency temporal acquisitions.**"
 
 "The *[Kii Peninsula] landslides caused 56 fatalities and further 32 deaths due to flooding or other hazards* in the Kii peninsula [3,4] [...] This is the second largest natural disaster in 2011 after the Tohoku-Oki earthquake and tsunami. [....] We constructed *an automatic method to extract landslides from large images for quick detection after disasters* [6,7]."
 
-"With a parameter set focusing on the completeness of detection, we achieved 98 % of detection from landslide catalog, but we have 50 times more false detection. With another parameter set focusing on the accuracy of
+"With a parameter set focusing on the completeness of detection, we achieved 98 % of detection from [landslide catalog](http://www.pwri.go.jp/team/volcano/deep_seated_landslides/deep_seated_landslides_Typhoon12_2011.pdf), but we have 50 times more false detection. With another parameter set focusing on the accuracy of
 detection, we achieved *80 % of detection from the catalog, and the signal-to-noise ratio was 27 %.*"
 
 *Data*: "[TerraSAR-X](https://en.wikipedia.org/wiki/TerraSAR-X) [...] an active phased array X-band SAR antenna (wavelength 31 mm). [....] descending tracks with the stripmap mode with HH polarization. [...] about 0.9 ~ 1.4 m and 1.8 ~ 2.0 m resolutions in range and azimuth directions [...] only coregistered and geocoded intensity images. ASTER Global Digital Elevation Model (GDEM) ver.2 were used for geocoding. [...] converted intensity images into Sunraster files." 
@@ -70,4 +70,3 @@ Parameters
 "...  define the object as a landslide if the difference of the location is less than 0.7 km.
 
 "320 trials" to identify optimal parameters.
-
