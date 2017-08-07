@@ -17,6 +17,11 @@ frequency temporal acquisitions.**"
 
 "... \[image processing\] tends to overestimate the damaged surface ... \[and\] is time consuming. It was estimated in this study, that each leaf required 4–5 min to be processed (picture taking, transfer and process) ... image processing presents no added value compared with visual assessments for estimating population density at the leaf level. The same results are obtained at the site level (i.e. when estimating several leaves collectively), although here image processing provides slightly better results." 
 
+[Detection of Plant Diseases Using Image Processing Tools - A Overview](
+Asha R. Patil Varsha I.Patil , B.S.Panchbhai](http://www.ijera.com/papers/Vol7_issue4/Part-2/H0704024445.pdf) Int. Journal of Engineering Research and Application www.ijera.com ISSN : 2248-9622, Vol. 7, Issue 4, ( Part -2) April 2017, pp.44-45
+
+[Contributed by Frank Lamosa -- needs qualification, and summary]
+
 ### Landslide Detection from Satellite Remote Sensing
 
 [Automatic Detection of Landslides from SAR Images: Application to the 2011 Kii Landslides](http://www.eqh.dpri.kyoto-u.ac.jp/~masumi/etc/yamada2013apsar.pdf), Masumi Yamada, Manabu Hashimoto, Yo Fukushima, Yuki Matsushi, Masahiro Chigira
