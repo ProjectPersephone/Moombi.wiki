@@ -49,6 +49,8 @@ Antoinette Tordesillasa, ZongzhengZhou, Robin Batterham
 
 See also https://phys.org/news/2018-08-landslide-boundaries-weeks.html#nRlv
 
+### Ground-truthing
+
 [Analysis of topographic parameters underpinning landslide occurrence in Kigezi highlands of southwestern Uganda](https://link.springer.com/article/10.1007/s11069-019-03787-x), Denis Nseka, Vincent Kakembo, Yazidhi Bamutaze, Frank Mugagga, in Natural Hazards, p.1-17, 20 September 2019
 
 
